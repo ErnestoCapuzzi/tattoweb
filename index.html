@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Editorial blackwork tattoo gallery — minimal, precise work. Appointment only." />
+  <title>Editorial Blackwork Tattoo Demo</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <div class="bg" aria-hidden="true"></div>
+
+  <header>
+    <div class="container">
+      <div class="topbar">
+        <a class="mast" href="#top" aria-label="Home">
+          <span class="mark" aria-hidden="true"></span>
+          <div>
+            <div class="title">NOIR INK</div>
+            <div class="sub">Blackwork editorial · appointment only</div>
+          </div>
+        </a>
+
+        <div class="navlinks" aria-label="Primary">
+          <a href="#gallery">Gallery</a>
+          <a href="#about">About</a>
+          <a href="#booking">Booking</a>
+          <a href="#faq">FAQ</a>
+        </div>
+
+        <div class="actions">
+          <a class="btn btn-outline" href="#gallery">View work</a>
+          <a class="btn btn-primary" href="#booking">Book</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="kicker"><span class="dot"></span> Blackwork editorial · 2026</div>
+            <h1>Blackwork,<br/>cut like a layout.</h1>
+            <p class="lede">
+              Bold contrast. Clean edges. Strong negative space.
+              A gallery-first experience that sells appointments, not noise.
+            </p>
+
+            <div class="meta">
+              <span class="tag accent">Blackwork-first</span>
+              <span class="tag">Custom designs</span>
+              <span class="tag">By appointment</span>
+              <span class="tag">Ages well</span>
+            </div>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#booking">Book a consult</a>
+              <a class="btn btn-outline" href="#gallery">Explore the gallery</a>
+            </div>
+          </div>
+
+          <!-- Editorial strip (artistic crops) -->
+          <aside class="strip" aria-label="Featured gallery strip">
+            <div class="strip-top">
+              <div>
+                <div class="label">Featured</div>
+                <div class="note">Click any frame to open the lightbox.</div>
+              </div>
+              <div class="note">ESC closes · ← → navigates</div>
+            </div>
+
+            <div class="strip-row">
+              <div class="shot crop a" tabindex="0"
+                   data-full="img/bw-01-back-panel.jpg"
+                   aria-label="Black panel · back · high contrast">
+                <span class="shot-sheen" aria-hidden="true"></span>
+              </div>
+
+              <div class="shot crop b" tabindex="0"
+                   data-full="img/bw-03-sternum-ornament.jpg"
+                   aria-label="Ornamental blackwork · sternum · symmetry">
+                <span class="shot-sheen" aria-hidden="true"></span>
+              </div>
+
+              <div class="shot crop c" tabindex="0"
+                   data-full="img/bw-08-detail-dotwork.webp"
+                   aria-label="Dotwork detail · close-up · texture">
+                <span class="shot-sheen" aria-hidden="true"></span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Gallery</h2>
+            <p>
+              Curated selection only. Premium blackwork is edited, not crowded.
+              (9 pieces, no filler.)
+            </p>
+          </div>
+          <a class="btn btn-outline" href="#booking">Book a consult</a>
+        </div>
+
+        <div class="editorial-grid" aria-label="Editorial masonry grid">
+
+          <!-- 1 -->
+          <article class="tile tall" tabindex="0" role="button" aria-haspopup="dialog"
+                   data-full="img/bw-01-back-panel.jpg"
+                   aria-label="Black panel · back · high contrast">
+            <div class="media"
+                 style="background-image:url('img/bw-01-back-panel.jpg'); background-size:cover; background-position:center;">
+            </div>
+            <div class="caption">
+              <div class="cap-title">Black panel · back</div>
+              <div class="cap-sub">High contrast, clean fill</div>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="tile square" tabindex="0" role="button" aria-haspopup="dialog"
+                   data-full="img/bw-02-forearm-band.jpg"
+                   aria-label="Blackwork band · forearm · clean edges">
+            <div class="media"
+                 style="background-image:url('img/bw-02-forearm-band.jpg'); background-size:cover; background-position:center;">
+            </div>
+            <div class="caption">
+              <div class="cap-title">Band · forearm</div>
+              <div class="cap-sub">Clean edges, perfect spacing</div>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="tile wide" tabindex="0" role="button" aria-haspopup="dialog"
+                   data-full="img/bw-03-sternum-ornament.jpg"
+                   aria-label="Ornamental blackwork · sternum · symmetry">
+            <div class="media"
+                 style="background-image:url('img/bw-03-sternum-ornament.jpg'); background-size:cover; background-position:center;">
+            </div>
+            <div class="caption">
+              <div class="cap-title">Ornamental · sternum</div>
+              <div class="cap-sub">Symmetry aligned to anatomy</div>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="tile" tabindex="0" role="button" aria-haspopup="dialog"
+                   data-full="img/bw-09-negative-space.avif"
+                   aria-label="Negative space · blackwork · balanced form">
+            <div class="media"
+                 style="background-image:url('img/bw-09-negative-space.avif'); background-size:cover; background-position:center;">
+            </div>
+            <div class="caption">
+              <div class="cap-title">Negative space</div>
+              <div class="cap-sub">Balanced form, quiet power</div>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article class="tile tall" tabindex="0" role="button" aria-haspopup="dialog"
+                   data-full="img/bw-04-shoulder-abstract.webp"
+                   aria-label="Abstract blackwork · shoulder · bold shape">
+            <div class="media"
+                 style="background-image:url('img/bw-04-shoulder-abstract.webp'); background-size:cover; background-position:center;">
+            </div>
+            <div class="caption">
+              <div class="cap-title">Abstract · shoulder</div>
+              <div class="cap-sub">Bold shape, minimal language</div>
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article class="tile square" tabindex="0" role="button" aria-haspopup="dialog"
+                   data-full="img/bw-06-calf-geometry.jpg"
+                   aria-label="Geometric blackwork · calf · flow aligned">
+            <div class="media"
+                 style="background-image:url('img/bw-06-calf-geometry.jpg'); background-size:cover; background-position:center;">
+            </div>
+            <div class="caption">
+              <div class="cap-title">Geometry · calf</div>
+              <div class="cap-sub">Flow aligned to movement</div>
+            </div>
+          </article>
+
+          <!-- 7 -->
+          <article class="tile wide" tabindex="0" role="button" aria-haspopup="dialog"
+                   data-full="img/bw-05-hand-black.jpg"
+                   aria-label="Hand blackwork · contrast · minimal layout">
+            <div class="media"
+                 style="background-image:url('img/bw-05-hand-black.jpg'); background-size:cover; background-position:center;">
+            </div>
+            <div class="caption">
+              <div class="cap-title">Hand blackwork</div>
+              <div class="cap-sub">Contrast, controlled layout</div>
+            </div>
+          </article>
+
+          <!-- 8 -->
+          <article class="tile" tabindex="0" role="button" aria-haspopup="dialog"
+                   data-full="img/bw-08-detail-dotwork.webp"
+                   aria-label="Dotwork detail · texture · micro contrast">
+            <div class="media"
+                 style="background-image:url('img/bw-08-detail-dotwork.webp'); background-size:cover; background-position:center;">
+            </div>
+            <div class="caption">
+              <div class="cap-title">Dotwork detail</div>
+              <div class="cap-sub">Texture, micro contrast</div>
+            </div>
+          </article>
+
+          <!-- 9 -->
+          <article class="tile tall" tabindex="0" role="button" aria-haspopup="dialog"
+                   data-full="img/bw-07-neck-piece.jpg"
+                   aria-label="Neck piece · blackwork · confident placement">
+            <div class="media"
+                 style="background-image:url('img/bw-07-neck-piece.jpg'); background-size:cover; background-position:center;">
+            </div>
+            <div class="caption">
+              <div class="cap-title">Neck piece</div>
+              <div class="cap-sub">Confident placement, clean read</div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>About the work</h2>
+            <p>Design-led blackwork. Calm sessions. Pieces that age well.</p>
+          </div>
+        </div>
+
+        <div class="split">
+          <div class="panel">
+            <h3>Contrast with intention</h3>
+            <p>
+              Blackwork is unforgiving. That’s why the composition matters:
+              hierarchy, negative space, and edges that stay crisp over time.
+            </p>
+
+            <ul class="list">
+              <li><span class="check">✓</span> Custom designs, built for your anatomy</li>
+              <li><span class="check">✓</span> Calm sessions, no rush, no chaos</li>
+              <li><span class="check">✓</span> Hygiene-first studio standards</li>
+            </ul>
+          </div>
+
+          <div class="panel">
+            <h3>Signature styles</h3>
+            <p>
+              Blackwork-focused with ornamental geometry and high-contrast pieces.
+              Dotwork details appear only when they elevate the layout.
+            </p>
+
+            <div class="style-tags">
+              <span class="tag">Black panels</span>
+              <span class="tag">Bands</span>
+              <span class="tag">Ornamental</span>
+              <span class="tag">Geometry</span>
+              <span class="tag">Dotwork details</span>
+              <span class="tag">Negative space</span>
+            </div>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#booking">Book a consult</a>
+              <a class="btn btn-outline" href="#gallery">Back to gallery</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section id="booking">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Booking</h2>
+            <p>Send your idea. You’ll get a clear plan and available dates.</p>
+          </div>
+        </div>
+
+        <div class="cta">
+          <div>
+            <h3 class="cta-title">Book a consult</h3>
+            <p class="cta-copy">
+              Include placement, approximate size, and references. If it’s a cover-up, share a clear photo.
+              Deposit secures your date and design time.
+            </p>
+
+            <div class="cta-tags">
+              <span class="tag accent">Mon–Sat · 12:00–20:00</span>
+              <span class="tag">Private studio</span>
+              <span class="tag">Address after confirmation</span>
+            </div>
+          </div>
+
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="https://wa.me/5491112345678" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="btn btn-outline" href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+            <a class="btn btn-outline" href="mailto:hello@noirinkstudio.com">Email</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>FAQ</h2>
+            <p>Clear answers. No confusion.</p>
+          </div>
+        </div>
+
+        <details>
+          <summary>Do you do custom designs? <span class="chev" aria-hidden="true">⌄</span></summary>
+          <p>Yes. Every piece is designed for your body and style. References help, but your tattoo will be unique.</p>
+        </details>
+
+        <details>
+          <summary>How do I book? <span class="chev" aria-hidden="true">⌄</span></summary>
+          <p>Send your idea plus placement and size. You’ll receive available dates and a clear plan.</p>
+        </details>
+
+        <details>
+          <summary>Is a deposit required? <span class="chev" aria-hidden="true">⌄</span></summary>
+          <p>Yes, to secure your appointment and design time.</p>
+        </details>
+
+        <details>
+          <summary>Walk-ins available? <span class="chev" aria-hidden="true">⌄</span></summary>
+          <p>No. Appointment-only keeps sessions calm and focused.</p>
+        </details>
+
+        <details>
+          <summary>How should I prepare? <span class="chev" aria-hidden="true">⌄</span></summary>
+          <p>Sleep well, eat before, hydrate, and avoid alcohol the day prior.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="foot">
+        <div>
+          <strong class="foot-brand">NOIR INK</strong>
+          <span class="foot-sub">Blackwork editorial · minimal tattooing</span>
+        </div>
+        <div class="foot-links">
+          <a href="#gallery">Gallery</a>
+          <a href="#booking">Booking</a>
+          <a href="#top">Top</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal / Lightbox -->
+  <div class="modal" id="lightbox" aria-hidden="true">
+    <div class="modal-backdrop" id="lightboxBackdrop" aria-hidden="true"></div>
+
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+      <div class="modal-topbar">
+        <div class="modal-title" id="lightboxTitle">
+          <span class="axis" aria-hidden="true"></span>
+          <span id="lightboxLabel">Gallery</span>
+        </div>
+
+        <div class="modal-actions">
+          <button class="icon-btn" id="prevBtn" type="button" aria-label="Previous image">←</button>
+          <button class="icon-btn" id="nextBtn" type="button" aria-label="Next image">→</button>
+          <button class="icon-btn" id="closeBtn" type="button" aria-label="Close">✕</button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-media">
+          <img id="lightboxImg" alt="Tattoo work preview" />
+        </div>
+        <div class="modal-caption" id="lightboxCaption">ESC closes · ← → navigates</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
